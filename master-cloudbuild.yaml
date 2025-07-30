@@ -15,7 +15,7 @@
 # Default Values
 substitutions:
   _SERVICE_NAME: hello-cloudrun
-  _REGION: us-central1
+  _REGION: us-east1
 
 steps:
 
@@ -41,7 +41,6 @@ steps:
             --region ${_REGION} \
             --image gcr.io/${PROJECT_ID}/${_SERVICE_NAME} \
             --tag=canary \
-            --no-traffic
 
 
   # Route Traffic
